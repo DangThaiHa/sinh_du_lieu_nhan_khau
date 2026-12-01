@@ -2,7 +2,7 @@
 
 Đây là script Python dùng để tạo dữ liệu giả lập nhân khẩu và hộ khẩu cho bài tập lớn. Dữ liệu được tạo để phục vụ việc nạp thử và thực nghiệm với MySQL, MongoDB.
 
-Script tạo hai file JSON trong một file ZIP:
+Script tạo hai file JSON cho bài của nhóm:
 
 - `nhan_khau.json`
 - `ho_khau.json`
